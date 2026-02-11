@@ -1,0 +1,12 @@
+---
+# Полезные ссылки
+docs:
+  - Docker:
+      href: https://docs.docker.com
+      icon: docker
+  - GitHub:
+      href: https://github.com
+      icon: github
+  - Cloudflare:
+      href: https://dash.cloudflare.com
+      icon: cloudflare
